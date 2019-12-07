@@ -32,7 +32,7 @@ TypeError: 'float' object cannot be interpreted as an integer
 - x // y (to round to an integer)
 
 SyntaxError: invalid syntax
- - raise ValueError, "p0 not given as a sequence and inspection"\
+ - raise ValueError, "p0 not given as a sequence and inspection"
  -  raise (ValueError, "p0 not given as a sequence and inspection"\)
 
 SyntaxError: invalid syntax
