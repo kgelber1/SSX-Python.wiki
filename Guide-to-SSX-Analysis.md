@@ -18,4 +18,4 @@ When we take a shot, the labview program running on Ion (the computer in the scr
 -	>httpd
 -	And to get back to ion:
 -	>exit
-	Otherwise you will have Ion already up and running. In that case, start up all the hardware. Again, assuming that HENE has already been aligned. 
+- Otherwise you will have Ion already up and running. In that case, start up all the hardware. Again, assuming that HENE has already been aligned. 
