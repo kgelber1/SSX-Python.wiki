@@ -2,7 +2,7 @@
 - Guide To SSX Analysis
     - [Startup](https://github.com/kgelber1/SSX-Python/wiki/Guide-to-SSX-Analysis:-Startup)
       - [Hardware Startup](https://github.com/kgelber1/SSX-Python/wiki/Guide-to-SSX-Analysis:-Hardware-Startup)
-      - [Software (Labview)]https://github.com/kgelber1/SSX-Python/wiki/Software-(Labview)-Startup
+      - [Software \(Labview\)](https://github.com/kgelber1/SSX-Python/wiki/Software-(Labview)-Startup)
     - [Magnetics Data](https://github.com/kgelber1/SSX-Python/wiki/Analyzing-Magnetics-Data)
       - [More info on Mag Data](https://github.com/kgelber1/SSX-Python/wiki/More-info-on-how-Mag-data-gets-read-in)
 
