@@ -6,7 +6,7 @@
     - [Envelope Shots](https://github.com/kgelber1/SSX-Python/wiki/Envelope-Shots)
 - [Taking Data](https://github.com/kgelber1/SSX-Python/wiki/Taking-Data)
 - [Getting Data](https://github.com/kgelber1/SSX-Python/wiki/Getting-Data)
-- [Getting the Code](https://github.com/kgelber1/SSX-Python/wiki/Guide-to-SSX-Analysis:-Startup)
+- [Getting the Code](https://github.com/kgelber1/SSX-Python/wiki/Getting-the-Code)
 - [Additional Downloads](https://github.com/kgelber1/SSX-Python/wiki/Guide-to-SSX-Analysis:-Startup)
 - [Running the Code](https://github.com/kgelber1/SSX-Python/wiki/Guide-to-SSX-Analysis:-Startup)
   - [Magnetics Data](https://github.com/kgelber1/SSX-Python/wiki/Analyzing-Magnetics-Data)
