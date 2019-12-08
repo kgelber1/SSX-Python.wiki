@@ -7,7 +7,7 @@
 - [Taking Data](https://github.com/kgelber1/SSX-Python/wiki/Taking-Data)
 - [Getting Data](https://github.com/kgelber1/SSX-Python/wiki/Getting-Data)
 - [Getting the Code](https://github.com/kgelber1/SSX-Python/wiki/Getting-the-Code)
-- [Additional Downloads](https://github.com/kgelber1/SSX-Python/wiki/Guide-to-SSX-Analysis:-Startup)
+- [Additional Downloads](https://github.com/kgelber1/SSX-Python/wiki/Additional-Downloads)
 - [Running the Code](https://github.com/kgelber1/SSX-Python/wiki/Guide-to-SSX-Analysis:-Startup)
   - [Magnetics Data](https://github.com/kgelber1/SSX-Python/wiki/Analyzing-Magnetics-Data)
     - [More info on Mag Data](https://github.com/kgelber1/SSX-Python/wiki/More-info-on-how-Mag-data-gets-read-in)
