@@ -5,7 +5,7 @@
     - [Software \(Labview\)](https://github.com/kgelber1/SSX-Python/wiki/Software-(Labview)-Startup)
     - [Envelope Shots](https://github.com/kgelber1/SSX-Python/wiki/Envelope-Shots)
 - [Taking Data](https://github.com/kgelber1/SSX-Python/wiki/Taking-Data)
-- [Getting Data](https://github.com/kgelber1/SSX-Python/wiki/Guide-to-SSX-Analysis:-Startup)
+- [Getting Data](https://github.com/kgelber1/SSX-Python/wiki/Getting-Data)
 - [Getting the Code](https://github.com/kgelber1/SSX-Python/wiki/Guide-to-SSX-Analysis:-Startup)
 - [Additional Downloads](https://github.com/kgelber1/SSX-Python/wiki/Guide-to-SSX-Analysis:-Startup)
 - [Running the Code](https://github.com/kgelber1/SSX-Python/wiki/Guide-to-SSX-Analysis:-Startup)
