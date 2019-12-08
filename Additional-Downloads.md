@@ -21,4 +21,4 @@ You will need:
 
     i.	https://ffmpeg.zeranoe.com/builds/
 
-I recommend getting pip, and installing the packages with pip install <package>
+I recommend getting pip, and installing the packages with pip install \<package\>
