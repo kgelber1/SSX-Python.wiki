@@ -69,3 +69,6 @@ IDS is down
 #### SOLUTION:
  → This is one of the more common errors. Often it will come back with the next shot. If it stays down for several shots, I would reccomend a restart. It is probably a hardware issue, if magnetics are fine. Also check that trans- impedence amplifiers have both 1 and 2 on. 
 
+## If you have a code question feel free to post an issue on GitHub or send me an email. Good Luck!
+
+--KG 12/7/19
